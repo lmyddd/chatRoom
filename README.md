@@ -132,43 +132,6 @@ DeepSeek 调用位于：`server/dao/deepseek.js`
 
 JWT 配置位于：`server/dao/jwt.js`
 
-## 安全建议（强烈建议）
-
-发布到 GitHub 前，请确保所有敏感信息都通过环境变量提供，不要提交 `.env`：
-
-- 数据库连接字符串使用 `MONGO_URI`
-- JWT 密钥使用 `JWT_SECRET`
-- 邮箱账号/授权码使用 `MAIL_USER`、`MAIL_PASS`
-- DeepSeek 密钥使用 `DEEPSEEK_API_KEY`
-- 前后端地址使用 `VITE_API_BASE_URL`、`VITE_SOCKET_URL`
-- 将 `.env` 加入 `.gitignore`
-
-建议变量示例：
-
-```env
-MONGO_URI=mongodb://127.0.0.1:27017/chatroom
-HTTP_PORT=3000
-SOCKET_PORT=8082
-CORS_ORIGIN=http://localhost:5173
-JWT_SECRET=replace_with_a_long_random_secret
-MAIL_USER=your_mail@example.com
-MAIL_PASS=your_mail_auth_code
-MAIL_HOST=smtp.qq.com
-MAIL_PORT=465
-MAIL_SECURE=true
-DEEPSEEK_API_KEY=sk-xxxx
-DEEPSEEK_BASE_URL=https://api.deepseek.com
-DEEPSEEK_MODEL=deepseek-chat
-VITE_API_BASE_URL=http://localhost:3000
-VITE_SOCKET_URL=http://localhost:8082
-```
-
-建议使用示例文件：
-
-- `server/.env.example`
-- `ui/.env.example`
-
-复制为 `.env` 后再填入真实值。
 
 ## 主要接口模块
 
